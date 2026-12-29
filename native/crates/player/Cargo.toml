@@ -1,0 +1,14 @@
+[package]
+name = "resonance-player"
+version = "0.5.1"
+edition = "2021"
+
+[dependencies]
+rodio = { version = "0.21.1", default-features = false, features = ["playback","symphonia-all"] }
+lofty = "0.22"
+rusqlite = { version = "0.37", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+walkdir = "2"
+encoding_rs = "0.8"
+chardetng = "0.1"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp"] }

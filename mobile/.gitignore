@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.preview/
+music-*
+.sound-tmp
+*.log
+/scripts/preview-windows.ps1
+/scripts/allow-preview.ps1

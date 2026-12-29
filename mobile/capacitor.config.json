@@ -1,0 +1,7 @@
+{
+  "appId": "app.resonance.mobile",
+  "appName": "Resonance",
+  "webDir": "dist",
+  "ios": { "contentInset": "never", "allowsLinkPreview": false },
+  "backgroundColor": "#f8f7f2"
+}

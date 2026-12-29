@@ -1,0 +1,9 @@
+{
+  "name": "resonance-local",
+  "productName": "Resonance",
+  "version": "0.1.0",
+  "private": true,
+  "main": "main.cjs",
+  "scripts": { "start": "electron ." },
+  "devDependencies": { "electron": "45.8.2" }
+}
